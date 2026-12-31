@@ -1,3 +1,0 @@
-The MIT license in LICENSE covers the code I wrote in this repository. It does not cover:
-
-- The temperature files in data_small, which come from the European Climate Assessment & Dataset (http://www.ecad.eu). They may be used for non-commercial research and education if the source is acknowledged, as each file explains.
